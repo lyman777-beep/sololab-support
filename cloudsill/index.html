@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudSill — Offline In-Flight Landmarks</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper { max-width: 680px; margin: 0 auto; padding: 64px 24px 48px; }
+        header { margin-bottom: 40px; }
+        h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.4px; margin-bottom: 6px; }
+        .tagline { font-size: 16px; color: var(--text-secondary); }
+        .lead { font-size: 16px; margin-top: 20px; }
+        h2 { font-size: 20px; font-weight: 600; margin-top: 40px; margin-bottom: 12px; letter-spacing: -0.2px; }
+        p { font-size: 15px; margin-bottom: 12px; }
+        ul { padding-left: 20px; margin-bottom: 12px; }
+        li { font-size: 15px; margin-bottom: 8px; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .link-cards { display: grid; gap: 12px; margin-top: 16px; }
+        .link-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            transition: transform 0.2s;
+        }
+        .link-card:hover { transform: translateY(-1px); }
+        .link-card .title { font-size: 15px; font-weight: 600; }
+        .link-card .desc { font-size: 13px; color: var(--text-secondary); }
+        .link-card a { font-size: 14px; font-weight: 500; white-space: nowrap; }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 28px; }
+            h2 { font-size: 18px; }
+            .link-card { flex-direction: column; align-items: flex-start; gap: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+            <h1>CloudSill</h1>
+            <p class="tagline">Offline in-flight landmarks &amp; terrain for the window seat.</p>
+            <p class="lead">Know the mountains, lakes and canyons beneath your wing — entirely offline in Airplane Mode.</p>
+        </header>
+
+        <h2>What CloudSill does</h2>
+        <ul>
+            <li><strong>Works offline:</strong> a bundled global satellite basemap, terrain shading, landmark data, and photos. No Wi-Fi needed in flight.</li>
+            <li><strong>Knows where you are:</strong> GPS when available; great-circle estimates from your route and departure time when it isn't, with a draggable scrubber for calibration.</li>
+            <li><strong>Window-seat bearings:</strong> see each landmark's clock direction and distance from your seat, left or right window.</li>
+            <li><strong>Keeps going when GPS drops:</strong> the ghost aircraft continues along the green line at your last ground speed, clearly marked as estimated.</li>
+            <li><strong>Seat advice &amp; flight poster:</strong> pick the better window before boarding and generate a shareable trip card after landing.</li>
+            <li><strong>Optional HD terrain:</strong> download high-resolution terrain along your route before you fly, free when the build is configured for it.</li>
+        </ul>
+
+        <h2>Free &amp; Pro</h2>
+        <p>All core viewing features are free. Pro adds local flight history, GPX export, and predicted sights along saved routes, available as a Single Flight Pass, an annual subscription, or a lifetime purchase. Prices are shown in the app and on the App Store.</p>
+
+        <h2>Help &amp; legal</h2>
+        <div class="link-cards">
+            <div class="link-card">
+                <div>
+                    <div class="title">Support</div>
+                    <div class="desc">FAQ, troubleshooting, and how to contact us</div>
+                </div>
+                <a href="support.html">Open</a>
+            </div>
+            <div class="link-card">
+                <div>
+                    <div class="title">Privacy Policy</div>
+                    <div class="desc">What stays on your device, and the little that doesn't</div>
+                </div>
+                <a href="privacy_policy.html">Read</a>
+            </div>
+            <div class="link-card">
+                <div>
+                    <div class="title">Terms of Use</div>
+                    <div class="desc">Usage, purchases, subscriptions, and disclaimers</div>
+                </div>
+                <a href="terms_of_use.html">Read</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+            <p>CloudSill is not a navigation or safety tool.</p>
+        </footer>
+    </div>
+</body>
+</html>
