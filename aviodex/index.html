@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AvioDex — Support</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 64px 24px 48px;
+        }
+        header { margin-bottom: 40px; }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 6px;
+        }
+        .tagline {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            letter-spacing: -0.2px;
+        }
+        p {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .contact-icon {
+            width: 44px; height: 44px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { width: 22px; height: 22px; fill: #fff; }
+        .contact-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .link-list {
+            list-style: none;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+        .link-list li { border-bottom: 1px solid var(--border); }
+        .link-list li:last-child { border-bottom: none; }
+        .link-list a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 20px;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text);
+        }
+        .link-list a:hover { background: var(--surface); text-decoration: none; }
+        .link-list a::after {
+            content: "›";
+            color: var(--text-secondary);
+            font-size: 20px;
+            line-height: 1;
+        }
+        .link-list span {
+            display: block;
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--text-secondary);
+        }
+
+        .note {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 20px 24px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-top: 32px;
+        }
+        .note strong { color: var(--text); }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .contact-card { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <h1>AvioDex</h1>
+            <p class="tagline">Offline-first aviation reference — airports, airlines, weather and flight tools in one app.</p>
+            <p class="tagline" style="margin-top:8px;">Built for pilots, flight students, dispatchers and aviation enthusiasts. The full reference database ships inside the app and works without a network connection.</p>
+        </header>
+
+        <h2>Contact</h2>
+        <div class="contact-card">
+            <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+                <div class="contact-label">Email — we usually reply within 24 hours</div>
+                <div class="contact-value"><a href="mailto:sololab.studio.official@gmail.com">sololab.studio.official@gmail.com</a></div>
+            </div>
+        </div>
+
+        <h2>Resources</h2>
+        <ul class="link-list">
+            <li>
+                <a href="support.html">
+                    <span>Support &amp; FAQ<span>Common questions, weather, saved data and purchases</span></span>
+                </a>
+            </li>
+            <li>
+                <a href="privacy_policy.html">
+                    <span>Privacy Policy<span>What the app stores and what it never collects</span></span>
+                </a>
+            </li>
+            <li>
+                <a href="terms_of_use.html">
+                    <span>Terms of Use<span>License, AvioDex Pro purchase and safety disclaimers</span></span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="note">
+            <strong>Not for navigation.</strong> AvioDex is a reference and situational-awareness tool.
+            Always use official weather briefings, NOTAMs and current charts for operational decisions.
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

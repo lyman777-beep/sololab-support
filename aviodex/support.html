@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — AvioDex</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 64px 24px 48px;
+        }
+        header { margin-bottom: 40px; }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 6px;
+        }
+        .tagline {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            letter-spacing: -0.2px;
+        }
+        p {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .contact-icon {
+            width: 44px; height: 44px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { width: 22px; height: 22px; fill: #fff; }
+        .contact-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .faq-list { margin-top: 8px; }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 18px 0;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: left;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: inherit;
+        }
+        .faq-q::after {
+            content: "+";
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--text-secondary);
+            transition: transform 0.2s;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+        .faq-item.open .faq-q::after {
+            content: "−";
+        }
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.open .faq-a {
+            max-height: 420px;
+            padding-bottom: 18px;
+        }
+        .faq-a p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+        .faq-a p + p { margin-top: 8px; }
+
+        .legal-links {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+        .legal-links a {
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legal-links a::before {
+            content: "";
+            width: 6px; height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .contact-card { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+            <h1>AvioDex Support</h1>
+            <p class="tagline">Offline-first aviation reference · Requires iOS / iPadOS 17.0 or later (Bundle ID: com.sololab.aviodex)</p>
+        </header>
+
+        <h2>Contact Us</h2>
+        <div class="contact-card">
+            <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+                <div class="contact-label">Email — we usually reply within 24 hours</div>
+                <div class="contact-value"><a href="mailto:sololab.studio.official@gmail.com">sololab.studio.official@gmail.com</a></div>
+            </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-q">Does AvioDex work offline?</button>
+                <div class="faq-a"><p>Yes. The airport, airline, navaid, aircraft, glossary and VOLMET reference databases are bundled inside the app and work with no network connection. METAR/TAF weather and the optional remote display configuration are the only features that use the network.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Where does the aviation data come from?</button>
+                <div class="faq-a"><p>Airport, runway, frequency and navaid data comes from OurAirports (public domain); airline data from Wikidata (CC0); dictionary and aircraft catalogs from FAA public publications; weather from aviationweather.gov. Source labels are shown in the app under Data Sources. Always cross-check operational data with official AIPs, NOTAMs and charts.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Weather (METAR/TAF) is not loading. What can I do?</button>
+                <div class="faq-a"><p>Weather requires an internet connection and the aviationweather.gov service to be reachable. AvioDex sends only the airport code for the station you opened, then decodes and caches the response on your device. Pull to refresh or tap Refresh weather; if the service is down, try again later. You can clear the weather cache in Settings → Storage.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What is AvioDex Pro, and what does it cost?</button>
+                <div class="faq-a"><p>AvioDex Pro is a one-time, non-consumable purchase that unlocks optional efficiency tools such as the crosswind calculator and great-circle distance. Regular price is $2.99; a $1.99 launch price may apply. There is no subscription. Airport, runway, frequency, navaid and basic weather information never require Pro.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I restore my Pro purchase?</button>
+                <div class="faq-a"><p>Make sure you are signed in with the same Apple ID used for the purchase, then open the Pro screen and tap Restore Purchases. Apple validates the purchase and re-enables Pro on that device.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I get a refund?</button>
+                <div class="faq-a"><p>All payments and refunds are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>. AvioDex never receives your payment details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Where are my favorites, recents and remarks stored?</button>
+                <div class="faq-a"><p>Only on your device, in the app's local storage. You can export a backup file, import it later, or erase all personal data in Settings → Data. Deleting the app also deletes its local data. There is no account and no cloud sync.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does AvioDex collect my data?</button>
+                <div class="faq-a"><p>No. There are no accounts, no analytics, no advertising and no tracking. METAR/TAF requests send only an airport code to aviationweather.gov; an optional remote configuration request fetches a static JSON file of display flags and sends no user identifier. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Which devices are supported?</button>
+                <div class="faq-a"><p>AvioDex requires iOS or iPadOS 17.0 or later and runs on iPhone and iPad, with a split-view layout on iPad. There is no Android version.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">I found an incorrect airport, airline or frequency. Can you fix it?</button>
+                <div class="faq-a"><p>Please email us the entry, what is shown, and what you believe is correct (a screenshot helps). The data is compiled from public sources and updated in app releases. For anything affecting a real flight, rely on official publications rather than AvioDex.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Can I use AvioDex for navigation or flight planning?</button>
+                <div class="faq-a"><p>No. AvioDex is a reference and situational-awareness tool, not a certified navigation or flight-planning system. Always use official weather briefings, NOTAMs and current charts for operational decisions.</p></div>
+            </div>
+
+        </div>
+
+        <h2>Legal</h2>
+        <p style="font-size:14px; color:var(--text-secondary);">
+            AvioDex is a reference tool, not for navigation. Aviation data may be incomplete or out of date; verify with official sources. Pro is a one-time purchase billed by Apple.
+        </p>
+        <div class="legal-links">
+            <a href="privacy_policy.html">Privacy Policy</a>
+            <a href="terms_of_use.html">Terms of Use</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.parentElement;
+            const wasOpen = item.classList.contains("open");
+            document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+            if (!wasOpen) item.classList.add("open");
+        });
+    });
+    </script>
+</body>
+</html>
