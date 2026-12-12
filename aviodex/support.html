@@ -189,7 +189,7 @@
 
             <div class="faq-item">
                 <button class="faq-q">Does AvioDex work offline?</button>
-                <div class="faq-a"><p>Yes. The airport, airline, navaid, aircraft, glossary and VOLMET reference databases are bundled inside the app and work with no network connection. METAR/TAF weather and the optional remote display configuration are the only features that use the network.</p></div>
+                <div class="faq-a"><p>Yes. The airport, airline, navaid, aircraft, glossary and VOLMET reference databases are bundled inside the app and work with no network connection. METAR/TAF weather, the optional remote display configuration and an optional database update are the only features that use the network.</p></div>
             </div>
 
             <div class="faq-item">
@@ -199,17 +199,17 @@
 
             <div class="faq-item">
                 <button class="faq-q">Weather (METAR/TAF) is not loading. What can I do?</button>
-                <div class="faq-a"><p>Weather requires an internet connection and the aviationweather.gov service to be reachable. AvioDex sends only the airport code for the station you opened, then decodes and caches the response on your device. Pull to refresh or tap Refresh weather; if the service is down, try again later. You can clear the weather cache in Settings → Storage.</p></div>
+                <div class="faq-a"><p>Weather requires an internet connection and the aviationweather.gov service to be reachable. AvioDex sends only the airport code for the station you opened, then decodes and caches the response on your device. Pull to refresh or tap Refresh weather; if the service is down, try again later. Clear all personal data in Settings also clears the weather cache.</p></div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-q">What is AvioDex Pro, and what does it cost?</button>
-                <div class="faq-a"><p>AvioDex Pro is a one-time, non-consumable purchase that unlocks optional efficiency tools such as the crosswind calculator and great-circle distance. Regular price is $2.99; a $1.99 launch price may apply. There is no subscription. Airport, runway, frequency, navaid and basic weather information never require Pro.</p></div>
+                <div class="faq-a"><p>AvioDex Pro is a one-time, non-consumable purchase that unlocks optional convenience features: favorites across every directory, remarks, the crosswind calculator, great-circle distance and backup &amp; restore (JSON files and iCloud). Regular price is $2.99; a $1.99 launch price may apply. There is no subscription. Airport, runway, frequency, navaid and basic weather information never require Pro.</p></div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-q">How do I restore my Pro purchase?</button>
-                <div class="faq-a"><p>Make sure you are signed in with the same Apple ID used for the purchase, then open the Pro screen and tap Restore Purchases. Apple validates the purchase and re-enables Pro on that device.</p></div>
+                <div class="faq-a"><p>Make sure you are signed in with the same Apple ID used for the purchase, then open the paywall (Unlock Pro) or Settings and tap Restore Purchases. Apple validates the purchase and re-enables Pro on that device.</p></div>
             </div>
 
             <div class="faq-item">
@@ -219,12 +219,27 @@
 
             <div class="faq-item">
                 <button class="faq-q">Where are my favorites, recents and remarks stored?</button>
-                <div class="faq-a"><p>Only on your device, in the app's local storage. You can export a backup file, import it later, or erase all personal data in Settings → Data. Deleting the app also deletes its local data. There is no account and no cloud sync.</p></div>
+                <div class="faq-a"><p>On your device, in the app's local storage. You can export a JSON backup, import it later, or erase all personal data in Settings. Pro users can also back the same file up to iCloud and restore it on another device. There is no account; deleting the app deletes its local data.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Can I favorite airlines, navaids or other records?</button>
+                <div class="faq-a"><p>Yes, with Pro. Every detail page has a star: airports, airlines, aircraft, navaids, dictionary terms and VOLMET stations. Saved items are grouped by directory in the Saved list, which you can reach from Airports, from Reference, or from Settings. Removing a saved item is always free.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why does AvioDex ask for my location?</button>
+                <div class="faq-a"><p>Only when you tap Find nearby airports in Tools. The app uses the location on the device to rank the closest airports; it is never uploaded or saved. Nearby airports also appear on an airport's detail page when coordinates are available. You can decline the permission and use every other feature normally.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do offline database updates work?</button>
+                <div class="faq-a"><p>When a database update is published for your build, Settings offers Check for database updates. The app downloads the new reference database, verifies its checksum, integrity and schema version, then installs it after confirmation. Quit and reopen the app to use it. The bundled database always remains as a fallback.</p></div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-q">Does AvioDex collect my data?</button>
-                <div class="faq-a"><p>No. There are no accounts, no analytics, no advertising and no tracking. METAR/TAF requests send only an airport code to aviationweather.gov; an optional remote configuration request fetches a static JSON file of display flags and sends no user identifier. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
+                <div class="faq-a"><p>No. There are no accounts, no analytics, no advertising and no tracking. METAR/TAF requests send only an airport code to aviationweather.gov; location stays on the device; the optional remote configuration request fetches a static JSON file of display flags; an optional database update downloads a public SQLite file. An iCloud backup is stored only in your own Apple account, and only if you ask for it. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
             </div>
 
             <div class="faq-item">
@@ -234,7 +249,7 @@
 
             <div class="faq-item">
                 <button class="faq-q">I found an incorrect airport, airline or frequency. Can you fix it?</button>
-                <div class="faq-a"><p>Please email us the entry, what is shown, and what you believe is correct (a screenshot helps). The data is compiled from public sources and updated in app releases. For anything affecting a real flight, rely on official publications rather than AvioDex.</p></div>
+                <div class="faq-a"><p>Please email us the entry, what is shown, and what you believe is correct (a screenshot helps). The data is compiled from public sources and refreshed in app releases and published database updates. For anything affecting a real flight, rely on official publications rather than AvioDex.</p></div>
             </div>
 
             <div class="faq-item">
