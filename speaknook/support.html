@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — SpeakNook</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 64px 24px 48px;
+        }
+        header { margin-bottom: 40px; }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 6px;
+        }
+        .tagline {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            letter-spacing: -0.2px;
+        }
+        p {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .contact-icon {
+            width: 44px; height: 44px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { width: 22px; height: 22px; fill: #fff; }
+        .contact-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .faq-list { margin-top: 8px; }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 18px 0;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: left;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: inherit;
+        }
+        .faq-q::after {
+            content: "+";
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--text-secondary);
+            transition: transform 0.2s;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+        .faq-item.open .faq-q::after {
+            content: "−";
+        }
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.open .faq-a {
+            max-height: 520px;
+            padding-bottom: 18px;
+        }
+        .faq-a p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+        .faq-a p + p { margin-top: 8px; }
+
+        .legal-links {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+        .legal-links a {
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legal-links a::before {
+            content: "";
+            width: 6px; height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .contact-card { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+            <h1>SpeakNook Support</h1>
+            <p class="tagline">Private on-device English speaking practice · Requires iOS 26 or later on iPhone (Bundle ID: com.sololab.SpeakNook)</p>
+        </header>
+
+        <h2>Contact Us</h2>
+        <div class="contact-card">
+            <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+                <div class="contact-label">Email — we usually reply within 24 hours</div>
+                <div class="contact-value"><a href="mailto:sololab.studio.official@gmail.com">sololab.studio.official@gmail.com</a></div>
+            </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-q">Does SpeakNook work offline?</button>
+                <div class="faq-a"><p>Yes, once the AI model and voice assets you want are installed. Conversation, speech recognition, corrections and text-to-speech run on your iPhone. Downloading an AI model or a voice requires an internet connection, and model downloads are the only network feature in the app.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why does SpeakNook need microphone and speech recognition access?</button>
+                <div class="faq-a"><p>The microphone records your spoken English and Apple's on-device speech framework turns it into text. The audio is processed on your device and is not uploaded by SpeakNook. You can revoke both permissions at any time in iPhone Settings → Privacy &amp; Security; the app then cannot hear you.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Which AI model does SpeakNook use?</button>
+                <div class="faq-a"><p>The language model runs entirely on your device. On supported devices SpeakNook can use Apple's on-device foundation model; otherwise it uses a local model that you download in Settings. SpeakNook does not send your conversations to a cloud AI provider.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I download, change or delete an AI model?</button>
+                <div class="faq-a"><p>Open Settings inside SpeakNook → Language Model or Offline Models. You can see the installed model, download another one with visible progress and cancellation, and delete models to free storage. Downloads come from Hugging Face or its mirror, which you can choose in Settings. Larger models usually give better answers but need more storage and memory.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Can SpeakNook search the web?</button>
+                <div class="faq-a"><p>No. SpeakNook has no web browsing or real-time search, so it cannot check news, weather or current prices. The tutor may say it cannot search. It is designed for speaking practice and explanations, not for live information.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does SpeakNook collect my data?</button>
+                <div class="faq-a"><p>No. There are no accounts, no analytics, no advertising and no tracking, and we never sell data. Conversations, audio and saved vocabulary stay on your iPhone. The only network requests are model downloads you explicitly start. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Where are my conversations stored, and how do I delete them?</button>
+                <div class="faq-a"><p>Practice sessions, messages, summaries and saved vocabulary are stored locally on your iPhone. Open the Review tab to browse or delete conversations. Downloaded models can be deleted in Settings. Deleting the app removes all of its local data. Because there is no account, data cannot be restored after deletion.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why did the tutor give a wrong correction?</button>
+                <div class="faq-a"><p>SpeakNook uses an AI language model, and AI models can be wrong, especially with grammar terminology or unusual words. The app adds safeguards such as curated grammar facts and reply checks, but it is not perfect. Treat feedback as practice guidance, not as an authority, and verify important questions with a teacher or dictionary.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Can I move my history to a new iPhone?</button>
+                <div class="faq-a"><p>SpeakNook has no account and no cloud sync, so conversations do not move between devices by themselves. An iPhone backup that includes app data may carry them to a restored device, depending on your backup settings. Keep your own notes if the history matters.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Is there a purchase, subscription or Pro version?</button>
+                <div class="faq-a"><p>The current version of SpeakNook does not sell any paid features, subscriptions or in-app purchases. If paid features are introduced later, they will be processed by Apple through the App Store, and Apple handles refunds at <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Which devices are supported?</button>
+                <div class="faq-a"><p>SpeakNook runs on iPhone with iOS 26 or later. It needs a device that can run the on-device speech and language models; very old hardware may not be supported. There is no Android version.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Can I use SpeakNook to prepare for IELTS or TOEFL?</button>
+                <div class="faq-a"><p>You can practice speaking scenarios and exam-style questions, but SpeakNook is not affiliated with IELTS, TOEFL or any test provider, and it does not give an official score. Use it for practice only; rely on official test materials for scoring and format.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I report a bug or request a feature?</button>
+                <div class="faq-a"><p>Email us with your iPhone model, iOS version, SpeakNook version, what you did, what happened and what you expected. A screenshot helps. Please do not include sensitive personal content from your conversations.</p></div>
+            </div>
+
+        </div>
+
+        <h2>Legal</h2>
+        <p style="font-size:14px; color:var(--text-secondary);">
+            SpeakNook is an AI English practice tool, not a certified teacher or a substitute for professional advice.
+            AI-generated feedback may be inaccurate. All processing happens on your device.
+        </p>
+        <div class="legal-links">
+            <a href="privacy_policy.html">Privacy Policy</a>
+            <a href="terms_of_use.html">Terms of Use</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.parentElement;
+            const wasOpen = item.classList.contains("open");
+            document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+            if (!wasOpen) item.classList.add("open");
+        });
+    });
+    </script>
+</body>
+</html>
