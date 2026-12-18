@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — QikVoice</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 64px 24px 48px;
+        }
+        header { margin-bottom: 40px; }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 6px;
+        }
+        .tagline {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            letter-spacing: -0.2px;
+        }
+        p {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .contact-icon {
+            width: 44px; height: 44px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { width: 22px; height: 22px; fill: #fff; }
+        .contact-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .faq-list { margin-top: 8px; }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 18px 0;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: left;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: inherit;
+        }
+        .faq-q::after {
+            content: "+";
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--text-secondary);
+            transition: transform 0.2s;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+        .faq-item.open .faq-q::after {
+            content: "−";
+        }
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.open .faq-a {
+            max-height: 420px;
+            padding-bottom: 18px;
+        }
+        .faq-a p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+        .faq-a p + p { margin-top: 8px; }
+
+        .legal-links {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+        .legal-links a {
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legal-links a::before {
+            content: "";
+            width: 6px; height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .contact-card { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+            <h1>QikVoice Support</h1>
+            <p class="tagline">Smart voice recorder and sleep sound capture · iPhone, iPad and Mac (Bundle ID: com.sololab.QikVoice)</p>
+        </header>
+
+        <h2>Contact Us</h2>
+        <div class="contact-card">
+            <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+                <div class="contact-label">Email — we usually reply within 24 hours</div>
+                <div class="contact-value"><a href="mailto:sololab.studio.official@gmail.com">sololab.studio.official@gmail.com</a></div>
+            </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-q">How do I record something?</button>
+                <div class="faq-a"><p>Open QikVoice and tap the big microphone button. Voice detection listens for speech and starts and stops on its own, so silence is skipped and your recordings stay small. Tap the button again to stop. Choose Quiet, Normal or Noisy under the sound mode to match your environment.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why does QikVoice ask for the microphone?</button>
+                <div class="faq-a"><p>Recording needs microphone access. It is used only while you are recording; audio is processed on your device and never uploaded. You can revoke access any time in Settings → Privacy &amp; Security → Microphone, but the app then cannot record.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does it keep recording when the screen is locked?</button>
+                <div class="faq-a"><p>Yes. Background audio is enabled, so recording continues while the screen is locked or you switch to another app. A foreground indicator stays visible while the microphone is in use.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Where are my recordings stored?</button>
+                <div class="faq-a"><p>On your device, in the app's own storage. Nothing is uploaded. To keep a file elsewhere, use Save or the share sheet (Save to Files, AirDrop, Mail, …). Clips are saved as WAV. Deleting a recording in the app, or deleting the app, removes the local files.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What is Sleep mode?</button>
+                <div class="faq-a"><p>Sleep mode is designed to run overnight. Instead of recording hours of silence, it keeps only sound events such as snoring, sleep talk or coughs, each saved as a separate clip. Switch the mode pill at the top of the screen to Sleep before you start.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What is QikVoice Pro, and what does it cost?</button>
+                <div class="faq-a"><p>QikVoice Pro is a one-time, non-consumable purchase (not a subscription). It unlocks unlimited recordings; the free version includes 10 recordings. The exact price in your currency is shown on the paywall before you buy, and it is charged by Apple through your App Store account.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I restore my Pro purchase?</button>
+                <div class="faq-a"><p>Make sure you are signed in with the same Apple ID used for the purchase, open the paywall (tap the heart / support entry) and tap Restore Purchases. Apple validates the purchase and re-enables Pro on that device.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I get a refund?</button>
+                <div class="faq-a"><p>All payments and refunds are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>. QikVoice never receives your payment details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does QikVoice collect my data?</button>
+                <div class="faq-a"><p>No. There are no accounts, no analytics, no advertising and no tracking. Recordings stay on your device and are only shared when you export them yourself. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Which devices and languages are supported?</button>
+                <div class="faq-a"><p>QikVoice runs on iPhone and iPad with iOS 15 or later, and a Mac build is also available. The interface is available in 19 languages, including English, Simplified and Traditional Chinese, Malay, Japanese, Korean, Spanish, French, German, Portuguese, Russian and Turkish.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why did part of my recording not get saved?</button>
+                <div class="faq-a"><p>Voice detection drops sections with no speech. In a very quiet room, switch to Quiet mode so it is more sensitive; in a noisy room, use Noisy mode. You can also calibrate the threshold from the settings if the environment level is unusual.</p></div>
+            </div>
+
+        </div>
+
+        <h2>Legal</h2>
+        <p style="font-size:14px; color:var(--text-secondary);">
+            QikVoice is a recording tool, not an emergency or medical device. Pro is a one-time purchase billed by Apple.
+        </p>
+        <div class="legal-links">
+            <a href="privacy_policy.html">Privacy Policy</a>
+            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank">Terms of Use (Apple EULA)</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.parentElement;
+            const wasOpen = item.classList.contains("open");
+            document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+            if (!wasOpen) item.classList.add("open");
+        });
+    });
+    </script>
+</body>
+</html>
