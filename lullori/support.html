@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — Lullori</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f5f5f7;
+            --border: #e5e5e5;
+            --text: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --accent: #0071e3;
+            --radius: 12px;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .wrapper {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 64px 24px 48px;
+        }
+        header { margin-bottom: 40px; }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 6px;
+        }
+        .tagline {
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            letter-spacing: -0.2px;
+        }
+        p {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+        .contact-icon {
+            width: 44px; height: 44px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-icon svg { width: 22px; height: 22px; fill: #fff; }
+        .contact-label {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 2px;
+        }
+        .contact-value {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .faq-list { margin-top: 8px; }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+        .faq-q {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 18px 0;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: left;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: inherit;
+        }
+        .faq-q::after {
+            content: "+";
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--text-secondary);
+            transition: transform 0.2s;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+        .faq-item.open .faq-q::after {
+            content: "−";
+        }
+        .faq-a {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+        .faq-item.open .faq-a {
+            max-height: 520px;
+            padding-bottom: 18px;
+        }
+        .faq-a p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+        .faq-a p + p { margin-top: 8px; }
+
+        .legal-links {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+        .legal-links a {
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legal-links a::before {
+            content: "";
+            width: 6px; height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .wrapper { padding: 40px 20px 32px; }
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .contact-card { align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+        <header>
+            <h1>Lullori Support</h1>
+            <p class="tagline">Private on-device bedtime stories and voice cloning · iPhone, iOS 16 or later (Bundle ID: com.sololab.Lullori)</p>
+        </header>
+
+        <h2>Contact Us</h2>
+        <div class="contact-card">
+            <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+                <div class="contact-label">Email — we usually reply within 24 hours</div>
+                <div class="contact-value"><a href="mailto:sololab.studio.official@gmail.com">sololab.studio.official@gmail.com</a></div>
+            </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-q">How do I create a voice for my bedtime stories?</button>
+                <div class="faq-a"><p>Open the Voice tab, pass the Parental Gate, and read the short line shown on screen in a quiet room. After a quick ambient-noise check and countdown, Lullori records a few seconds of audio, builds a private voice profile on your iPhone, and lets you preview it. The app asks you to confirm that you have permission to clone the voice before you record. You can record separate Mom, Dad and optional Narrator voices.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Are my recordings and cloned voices uploaded?</button>
+                <div class="faq-a"><p>No. Recordings and cloned voices are processed and stored only on your iPhone, inside the app's private sandbox. They are never uploaded, shared or used to train any model. Lullori has no account system and no cloud voice service. You can delete a voice at any time in the Voice tab (after the Parental Gate); deleting the app removes all local data.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What is Picture-Book Read-Aloud?</button>
+                <div class="faq-a"><p>Picture-Book Read-Aloud is included with Lullori Plus. Take a photo of a picture-book page or choose an image, and Apple's Vision framework recognizes the text on your iPhone. You can edit the recognized text before playing it aloud in your family's voice. The photo is never saved or uploaded, and the recognized text stays on the device. A local child-safety check runs before playback. The feature is protected by the Parental Gate.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What does Lullori Plus include and what does it cost?</button>
+                <div class="faq-a"><p>Lullori Plus unlocks all 595 bedtime stories and Picture-Book Read-Aloud. Plans are $5.99 per month, $34.99 per year, or a one-time $69.99 lifetime purchase. Monthly and yearly plans are auto-renewable subscriptions: payment is charged to your Apple Account at confirmation, and the subscription renews automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel in your App Store subscription settings. The lifetime option is a one-time non-consumable purchase.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">What do the "by book" and "by set" purchases unlock?</button>
+                <div class="faq-a"><p>You can buy stories by book or by set as one-time purchases instead of subscribing. Each book or set unlocks only the stories it contains for the selected language. There are 41 one-time products across 10 languages: books are $4.99 (short), $7.99 (medium) or $9.99 (long), with the English Public-Domain Classics at $12.99; complete sets are $16.99, or $26.99 for English. Buying a book or set does not unlock Plus and does not unlock Picture-Book Read-Aloud.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I restore purchases on a new device or after reinstalling?</button>
+                <div class="faq-a"><p>Open the Plus paywall and tap "Restore purchase", then complete the Parental Gate. Purchases are tied to the Apple Account you used to buy them, so use the same Apple Account. Subscriptions and non-consumable purchases are verified with Apple StoreKit. If a purchase still does not appear, check that you are signed in to the correct Apple Account in the App Store and try again.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why does Japanese require a dictionary download?</button>
+                <div class="faq-a"><p>Japanese text-to-speech uses the open-source Open JTalk dictionary, which is too large to bundle with the app. The first time you select Japanese, Lullori explains the download (~22 MB compressed, about 107 MB after extraction) and downloads it only after you confirm. The files come from public Hugging Face or GitHub mirrors and are verified with SHA-256. The request downloads only — nothing from your device is uploaded. If the download fails you can retry or choose another language.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does Lullori work offline?</button>
+                <div class="faq-a"><p>Yes. The core speech model and voice-cloning encoder are bundled inside the app, so voice cloning and stories in English, Chinese, Japanese, Korean, German, Spanish, French, Italian and Portuguese work without a connection once the Japanese dictionary (if needed) is downloaded. The only two network uses are App Store purchases/restores and the optional Japanese dictionary download.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Does Lullori collect data, show ads or use analytics?</button>
+                <div class="faq-a"><p>No. Lullori has no accounts, no ads, no tracking, no third-party analytics, no crash-reporting SDKs and no telemetry. The app's privacy manifest declares no collected data, and the App Store privacy label is "Data Not Collected". Engine telemetry is disabled at build time and at runtime. See the <a href="privacy_policy.html">Privacy Policy</a> for details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Where is my data stored, and how do I delete it?</button>
+                <div class="faq-a"><p>Recordings, cloned voices, settings, language choice, Japanese-dictionary consent and the downloaded dictionary stay in the app's private sandbox on your iPhone. Delete any cloned voice in the Voice tab (Parental Gate required); deleting the app removes all local app data, including the dictionary. Purchase and subscription records are held by Apple, not by us. If you use iPhone backups, your device backup settings and Apple control whether app data is included in that backup.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I manage or cancel a subscription, or request a refund?</button>
+                <div class="faq-a"><p>Open iPhone Settings → [your name] → Subscriptions (or the App Store app → Apple Account → Subscriptions), select Lullori and choose Cancel Subscription. Cancel at least 24 hours before the renewal date to avoid the next charge. All billing and refunds are handled by Apple; request a refund at <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>. We never receive your payment details.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Why does Lullori need microphone or camera access?</button>
+                <div class="faq-a"><p>Microphone access is used only while you record a short bedtime line to create a voice profile and to check the quiet-room noise level. Camera access is used only when you take a photo for Picture-Book Read-Aloud (or you can use the system photo picker, which does not grant access to your whole library). Neither is used for tracking. You can revoke microphone or camera permission at any time in iPhone Settings → Privacy &amp; Security.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">Which devices are supported?</button>
+                <div class="faq-a"><p>Lullori runs on iPhone with iOS 16 or later. It is designed for portrait use and does not have an Android version. The on-device speech engine runs locally on the iPhone; older devices may synthesize stories more slowly than newer models.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-q">How do I report a bug or request a feature?</button>
+                <div class="faq-a"><p>Email us with your iPhone model, iOS version, Lullori version, what you did, what happened and what you expected. A screenshot helps. Please do not include sensitive personal content such as recordings or private photos.</p></div>
+            </div>
+
+        </div>
+
+        <h2>Legal</h2>
+        <p style="font-size:14px; color:var(--text-secondary);">
+            Lullori is a family bedtime-story app. Voice synthesis and story playback run on your device.
+            Synthesized speech may be imperfect; stories are for calm family entertainment and are not
+            medical or professional advice.
+        </p>
+        <div class="legal-links">
+            <a href="privacy_policy.html">Privacy Policy</a>
+            <a href="terms_of_use.html">Terms of Use</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 SoloLab Studio. All rights reserved.</p>
+            <p style="margin-top:8px;"><a href="index.html">Lullori Home</a> · <a href="../index.html">SoloLab Support Center</a></p>
+        </footer>
+    </div>
+
+    <script>
+    document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+            const item = btn.parentElement;
+            const wasOpen = item.classList.contains("open");
+            document.querySelectorAll(".faq-item").forEach(i => i.classList.remove("open"));
+            if (!wasOpen) item.classList.add("open");
+        });
+    });
+    </script>
+</body>
+</html>
